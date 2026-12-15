@@ -1,0 +1,1 @@
+export function Loading(){return <div className="state"><div className="spinner"/><h3>Loading products...</h3></div>}export function ErrorBox({message,retry}){return <div className="state"><h3>Couldn't load the store</h3><p>{message}</p>{retry&&<button className="button" onClick={retry}>Try again</button>}</div>}
